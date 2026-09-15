@@ -1,0 +1,33 @@
+{
+  "name": "elektron-frontend",
+  "version": "4.3.2",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.3.9",
+    "@tanstack/react-query": "^4.29.0",
+    "axios": "^1.4.0",
+    "framer-motion": "^11.11.17",
+    "jspdf": "^2.5.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-is": "^18.3.1",
+    "react-router-dom": "^7.9.6",
+    "recharts": "^2.15.4",
+    "socket.io-client": "^4.8.1",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "vite": "^5.0.0"
+  }
+}

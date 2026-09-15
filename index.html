@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="/src/assets/elektronlogo.png" />
+    <meta name="description" content="ELEKTRON METER IoT: monitoreo, control y facturación inteligente de energía." />
+    <title>ELEKTRON METER IoT · Monitoreo energético</title>
+    <!--
+      Anti-FOUC: aplica la clase "dark" al <html> antes del primer
+      render de React, leyendo la preferencia guardada por
+      src/store/themeStore.js (misma clave: 'elektron_theme'). Evita
+      el parpadeo de tema claro->oscuro al cargar la pagina.
+    -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('elektron_theme');
+          var theme =
+            stored === 'dark' || stored === 'light'
+              ? stored
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches
+              ? 'light'
+              : 'dark';
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 dark:bg-slate-950 transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
